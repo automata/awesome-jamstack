@@ -86,6 +86,7 @@ _For more resources about Static Web Apps see (Awesome Static Web Apps)[https://
 
 - [Jamstack.new](https://jamstack.new) - Create a new Jamstack website with 1 click, brought to you by Stackbit
 - [Storipress](https://storipress.com) - All-in-one publishing + blogging platform with integrated site builder and workflow management.
+- [Cachecool](https://cache.cool) - Website builder for small businesses: pick a finished HTML template, edit it, and publish to your own domain.
 - [Draftbox](https://draftbox.co) - Lightning fast, secure front-end for your WordPress or Ghost blog, without coding.
 - [Plasmic](https://www.plasmic.app/) - Powerful design tool for building your React components and Jamstack websites visually.
 - [TeleportHQ](https://teleporthq.io/) - Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to create and publish your headless static websites instantly. Free code export, 3 free projects, unlimited collaborators.
