@@ -179,6 +179,7 @@ _For a more complete list see [Jamstack generators](https://jamstack.org/generat
 - [Arengu](https://www.arengu.com) - Build signup and login forms with Arengu, enable social login, add 2FA or use passwordless flows to authenticate users with your API or identity provider.
 - [Static Forms](https://www.staticforms.xyz/) - Integrate HTML forms easily without any server side code. After user submits the form we'll send you content of the form to your registered email.
 - [Form.taxi](https://form.taxi) - An endpoint for HTML forms to handle submissions with ease. It offers a rich feature set with email notifications, file uploads, submissions archive, GDPR-compliant data processing and a lot more.
+- [Zephos Forms](https://forms.zephos.dev) - Form backend for static sites and AI-built apps. Point a plain HTML form or a fetch call at one endpoint, and it stores each submission, emails you and filters spam with a honeypot and optional Cloudflare Turnstile. Free for 250 submissions a month across 3 forms.
 
 ### E-commerce
 
