@@ -90,6 +90,7 @@ _For more resources about Static Web Apps see (Awesome Static Web Apps)[https://
 - [Plasmic](https://www.plasmic.app/) - Powerful design tool for building your React components and Jamstack websites visually.
 - [TeleportHQ](https://teleporthq.io/) - Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to create and publish your headless static websites instantly. Free code export, 3 free projects, unlimited collaborators.
 - [Silex](https://www.silex.me) - Visual website builder that outputs static HTML and CSS. Connects to any headless CMS, self-hostable, no lock-in.
+- [Velluma](https://velluma.exotools.dev/) - Desktop editor for Linux that builds and edits a static site's own files by eye: click the page, and each change goes into the HTML element or CSS rule that owns it. Free during the beta.
 
 ## Jamstack Sites Showcase
 
