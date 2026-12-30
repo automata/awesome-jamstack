@@ -151,6 +151,7 @@ _For a more complete list see [Jamstack generators](https://jamstack.org/generat
 - [Agility CMS](https://agilitycms.com) - The best of both worlds for developers and content editors.
 - [CloudCannon](https://cloudcannon.com/) - The Git-based CMS for your Jamstack sites.
 - [Contember](https://www.contember.com) - Bespoke content management. Build and run GraphQL API and user-centric administration without any hassle.
+- [Surreal CMS](https://www.surrealcms.com/) - Free for personal, educational and non-profit websites, and around since 2008. Clients edit plain HTML sites in the browser, with changes saved to the existing host.
 
 ## API
 
