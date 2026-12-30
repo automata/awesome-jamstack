@@ -260,6 +260,8 @@ _For a more complete list see [Awesome Serverless](https://github.com/pmuens/awe
 
 ## Tutorials / Articles
 
+- [Vue / Nuxt Hosting Picker](https://vuetelemetry.com/vue-nuxt-hosting-picker) - Compare static hosting, managed platforms and VPS options based on a project’s deployment needs. Includes affiliate links.
+
 - [Ghost on the Jamstack](https://blog.ghost.org/jamstack/)
 - [Jamstack Ecosystem](https://bejamas.io/blog/jamstack-ecosystem/)
 - [Building a contact form in Gatsby using Getform](https://blog.getform.io/building-a-gatsby-contact-form-using-getform)
